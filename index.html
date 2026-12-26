@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gabriel Eduardo Hernández | Senior Full Stack Engineer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Senior full stack engineer with 8+ years in .NET, Angular and cloud, building with AI coding agents. Creator of LibreShard and co-builder of Taren. Based in Guadalajara, Mexico.">
+<meta name="theme-color" content="#b4c9da">
+<link rel="canonical" href="https://gabriel-eh.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gabriel-eh.github.io/">
+<meta property="og:title" content="Gabriel Eduardo Hernández, senior full stack engineer">
+<meta property="og:description" content="8+ years in .NET, Angular and cloud, building with AI coding agents.">
+<meta property="og:image" content="https://gabriel-eh.github.io/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+
+<header class="hero band">
+  <nav aria-label="Main">
+    <a href="#work">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="intro">
+    <h1>Gabriel Eduardo Hernández</h1>
+    <p class="lead">Senior full stack engineer. I build and migrate .NET, Angular and cloud systems, and I work with AI coding agents under specs and tests.</p>
+    <p class="actions">
+      <a class="btn" href="mailto:hernandez.gabrieleduardo@gmail.com">Email me</a>
+      <a class="btn line" href="https://www.linkedin.com/in/gabrielhernandez582">LinkedIn</a>
+      <a class="btn line" href="https://github.com/libreshard">GitHub</a>
+    </p>
+    <p class="where">8+ years of experience. Based in Guadalajara, Mexico, open to remote and international roles.</p>
+  </div>
+  <div class="scene">
+    <div class="tablet"><img src="img/libreshard-tablet.webp" width="1283" height="803" alt="LibreShard on a tablet: large touch buttons to record, stream and switch scenes" fetchpriority="high"></div>
+    <div class="phone"><img src="img/taren-guard.webp" width="540" height="1212" alt="Taren on a guard's phone: a visitor's PIN has been validated and access is allowed"></div>
+  </div>
+</header>
+
+<main>
+<section id="work" class="shard band">
+  <div class="copy">
+    <h2>LibreShard</h2>
+    <p class="lead">An open-source app that turns any tablet, phone or spare screen into a touch control deck for your PC.</p>
+    <p>Scan a QR code and the panel opens in the device's browser: nothing to install on it, no account and no cloud. I created it and lead its architecture, interface and implementation.</p>
+    <ul>
+      <li><b>Permission-based plugins.</b> Panels run sandboxed, and the PC presses only the keys a panel declared and the user approved.</li>
+      <li><b>Local by design.</b> A server on the user's own network, with a separate pairing token for each device.</li>
+      <li><b>Tested and shipped in the open.</b> Automated tests and CI on GitHub Actions, for Windows and Linux, under Apache-2.0.</li>
+    </ul>
+    <p class="stack">JavaScript, Electron, native web technologies, GitHub Actions</p>
+    <p class="actions">
+      <a class="btn" href="https://libreshard.com">Visit libreshard.com</a>
+      <a class="btn line" href="https://github.com/libreshard/libreshard">Read the source</a>
+    </p>
+  </div>
+  <div class="shots">
+    <img src="img/libreshard-desktop.webp" width="868" height="783" loading="lazy" alt="The LibreShard window on the PC, listing installed panels with their permissions">
+    <div class="tablet"><img src="img/libreshard-menu.webp" width="1283" height="803" loading="lazy" alt="The panel menu as it appears on the tablet"></div>
+  </div>
+</section>
+
+<section class="taren band">
+  <div class="shots">
+    <div class="phone"><img src="img/taren-pass.webp" width="540" height="1212" loading="lazy" alt="A resident's list of visitor passes in Taren, one with a QR code and one with a PIN"></div>
+    <img src="img/taren-admin.webp" width="540" height="445" loading="lazy" alt="Taren's summary for administrators: reservations, visits inside, packages and reports">
+  </div>
+  <div class="copy">
+    <h2>Taren</h2>
+    <p class="lead">Access control for gated communities, used by residents, guards and administrators in one app.</p>
+    <p>Residents share a QR or PIN pass, the guard validates it at the gatehouse, and the administration gets a complete log. It also handles packages, reservations and notices. The Android app is on Google Play.</p>
+    <dl>
+      <div><dt>100%</dt><dd>of the frontend</dd></div>
+      <div><dt>~80%</dt><dd>of the backend</dd></div>
+      <div><dt>~50%</dt><dd>of product design</dd></div>
+    </dl>
+    <p>That is my share of the work in a team of three, since June 2024.</p>
+    <p class="stack">.NET 8, Node.js, React with TypeScript, Flutter, PostgreSQL</p>
+    <p class="actions"><a class="btn" href="https://tarenapp.com/en">Visit tarenapp.com</a></p>
+  </div>
+</section>
+
+<section class="ai band">
+  <h2>Building with AI, and building AI tools</h2>
+  <div class="cols">
+    <article>
+      <h3>Cloud migration agent</h3>
+      <p>A proof of concept I built from scratch at Aeries Technology, test first. It was demoed in a client project, and the client agreed to adopt it with changes and additions.</p>
+      <ol class="flow">
+        <li><b>Reads</b> the legacy infrastructure</li>
+        <li><b>Reasons</b> with Anthropic models through LangChain</li>
+        <li><b>Writes</b> an Azure deployment plan as ARM templates</li>
+      </ol>
+      <p class="stack">Python, LangChain, Anthropic API, ARM templates</p>
+    </article>
+    <article>
+      <h3>Artifact-to-project generator</h3>
+      <p>My own tool, in progress since March 2025. It turns AI-generated artifacts into stable projects built from templates that have already been reviewed and tested, so a platform's foundation goes up faster and with fewer errors.</p>
+      <p class="stack">.NET 9, now .NET 10</p>
+    </article>
+    <article>
+      <h3>How I use coding agents</h3>
+      <dl class="steps">
+        <div><dt>Specify</dt><dd>The spec states the intent before any code.</dd></div>
+        <div><dt>Build</dt><dd>I pair with Claude Code and GitHub Copilot.</dd></div>
+        <div><dt>Verify</dt><dd>Tests decide whether generated code is right.</dd></div>
+        <div><dt>Ship</dt><dd>CI/CD takes it out through GitHub Actions.</dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<section id="experience" class="exp band">
+  <h2>From .NET Framework 4.5 to .NET&nbsp;8, on the job</h2>
+  <p class="lead">Two of those jobs were migrations: .NET Framework to .NET 6, and Java to .NET 8.</p>
+
+  <div class="chart" role="img" aria-label="Timeline of professional use from April 2018 to June 2026. .NET Framework 4.5 at TotalTech, 2018 to 2019. .NET Framework 4.6 and .NET Core 2 at Northware, 2019 to 2022. .NET Core 3 at Northware, 2020 to 2022. .NET 6 at Infosys, 2022 to 2023. .NET 7 at Infosys, 2023 to 2024. .NET 8 at Aeries, 2024 to 2026. Angular at Northware, Infosys and Aeries, 2020 to 2026.">
+    <div class="row head"><span></span><div class="track">
+      <i class="tt" style="--s:0;--l:19">TotalTech</i><i class="nw" style="--s:19;--l:32">Northware</i><i class="in" style="--s:51;--l:24">Infosys</i><i class="ae" style="--s:75;--l:24">Aeries</i></div></div>
+    <div class="row"><span>Framework 4.5</span><div class="track"><i class="tt" style="--s:0;--l:20"></i></div></div>
+    <div class="row"><span>Framework 4.6</span><div class="track"><i class="nw" style="--s:19;--l:32"></i></div></div>
+    <div class="row"><span>.NET Core 2</span><div class="track"><i class="nw" style="--s:19;--l:32"></i></div></div>
+    <div class="row"><span>.NET Core 3</span><div class="track"><i class="nw" style="--s:27;--l:24"></i></div></div>
+    <div class="row"><span>.NET 6</span><div class="track"><i class="in" style="--s:51;--l:7"></i></div></div>
+    <div class="row"><span>.NET 7</span><div class="track"><i class="in" style="--s:58;--l:17"></i></div></div>
+    <div class="row"><span>.NET 8</span><div class="track"><i class="ae" style="--s:75;--l:19"></i></div></div>
+    <div class="row"><span>Angular</span><div class="track"><i class="nw" style="--s:27;--l:24"></i><i class="in" style="--s:51;--l:24"></i><i class="ae" style="--s:97;--l:2"></i></div></div>
+    <div class="row axis"><span></span><div class="track"><u style="--s:9">2019</u><u class="odd" style="--s:21">2020</u><u style="--s:33">2021</u><u class="odd" style="--s:45">2022</u><u style="--s:57">2023</u><u class="odd" style="--s:69">2024</u><u style="--s:81">2025</u><u class="odd" style="--s:93">2026</u></div></div>
+  </div>
+
+  <div class="jobs">
+    <article>
+      <h3>Aeries Technology</h3>
+      <p class="when">Senior Software Engineer, Jul 2024 to Jun 2026</p>
+      <ul>
+        <li>Migrated the backend APIs of an insurance company's sales prospecting system from Java to .NET 8, with Entity Framework, SQL Server and xUnit tests.</li>
+        <li>Added background and parallel processing to make better use of resources.</li>
+        <li>Ran, tested and fixed Azure deployments for an aviation company (AKS, App Gateway, Terraform, GitHub Actions) and optimized PostgreSQL queries and indexes.</li>
+        <li>Reviewed code and mentored teammates.</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Infosys Technologies</h3>
+      <p class="when">.NET Developer and technical team lead, Jul 2022 to Jun 2024</p>
+      <ul>
+        <li>Led a team of five, myself included, while coding hands-on in a migration of about 110 people for an investment management firm.</li>
+        <li>The migration took the platform from .NET Framework to .NET 6 and 7, and from a physical server to AWS.</li>
+        <li>Built and migrated API endpoints and microservices, and tuned PostgreSQL in production.</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Northware</h3>
+      <p class="when">.NET Developer, Nov 2019 to Jun 2022</p>
+      <ul>
+        <li>Designed and built an HR and recruitment platform from scratch with Angular and a .NET Core 3 API.</li>
+        <li>Owned the finance and billing application, including its payment gateway integrations.</li>
+      </ul>
+    </article>
+    <article>
+      <h3>TotalTech</h3>
+      <p class="when">Junior .NET Developer, Apr 2018 to Nov 2019</p>
+      <ul>
+        <li>Built ASP.NET MVC applications for several clients, from planning to production support.</li>
+        <li>Projects included private jet booking, insurance sales, water utility billing and a hotel cinema system.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="skills" class="skills band">
+  <h2>What I work with</h2>
+  <dl>
+    <div><dt>Backend</dt><dd>C#, .NET, ASP.NET, Entity Framework, REST APIs, microservices, Node.js, NestJS, Python</dd></div>
+    <div><dt>Frontend and mobile</dt><dd>Angular, React, TypeScript, JavaScript, Flutter, React Native</dd></div>
+    <div><dt>Data</dt><dd>SQL Server, PostgreSQL (4+ years, with query and index optimization), MySQL, MongoDB, DynamoDB</dd></div>
+    <div><dt>Cloud and DevOps</dt><dd>Azure, AWS, Kubernetes, Docker, Terraform, ARM templates, GitHub Actions, Azure DevOps</dd></div>
+    <div><dt>AI</dt><dd>Claude Code, GitHub Copilot, Anthropic API, LangChain, RAG, multi-agent orchestration, Ollama, LM Studio</dd></div>
+    <div><dt>Education and languages</dt><dd>Industrial Engineer, UNEG (Venezuela). Diploma in Web and Mobile App Development, Fundación Carlos Slim. Spanish native, English upper-intermediate.</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer id="contact" class="contact band">
+  <img src="img/gabriel.webp" width="800" height="734" loading="lazy" alt="Portrait of Gabriel Eduardo Hernández">
+  <div class="copy">
+    <h2>Let's work together</h2>
+    <p class="lead">I'm looking for my next senior role in .NET, Angular, cloud or AI-assisted development.</p>
+    <p><a class="mail" href="mailto:hernandez.gabrieleduardo@gmail.com">hernandez.gabrieleduardo<wbr>@gmail.com</a></p>
+    <p class="actions">
+      <a class="btn" href="https://www.linkedin.com/in/gabrielhernandez582">LinkedIn</a>
+      <a class="btn line" href="https://github.com/gabriel-eh/gabriel-eh.github.io">Source of this page</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
