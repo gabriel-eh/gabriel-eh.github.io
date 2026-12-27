@@ -50,7 +50,7 @@ a { color: inherit; text-underline-offset: 4px; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn {
-  display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px;
+  display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px;
   border: 2px solid var(--b, var(--ink)); border-radius: 10px;
   background: var(--b, var(--ink)); color: var(--t, #fff);
   font-weight: 700; text-decoration: none;
